@@ -1,0 +1,329 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lunéa Fashion</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS Internal -->
+    <style>
+        body {
+            background-color: #f7f3fb;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Welcome Screen */
+        .welcome {
+            background-color: #76518f;
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .welcome h1 {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .welcome p {
+            color: #f0e8f7;
+            margin-bottom: 25px;
+        }
+
+        .btn-start {
+            background-color: #f2e6d5;
+            color: #624078;
+            padding: 10px 30px;
+            border-radius: 5px;
+            text-decoration: none;
+        }
+
+        .btn-start:hover {
+            background-color: white;
+            color: #624078;
+        }
+
+        .navbar {
+            background-color: #76518f;
+        }
+
+        .navbar-brand {
+            font-weight: bold;
+        }
+
+        .home {
+            background-color: #e9ddf5;
+            padding: 70px 20px;
+        }
+
+        .home h1 {
+            color: #624078;
+            margin-bottom: 15px;
+        }
+
+        .home p {
+            color: #555;
+        }
+
+        .btn-purple {
+            background-color: #76518f;
+            color: white;
+        }
+
+        .btn-purple:hover {
+            background-color: #624078;
+            color: white;
+        }
+
+        .category {
+            background-color: white;
+            padding: 18px;
+            border: 1px solid #d8c7e7;
+            border-radius: 5px;
+        }
+
+        .card {
+            border: 1px solid #ddd;
+        }
+
+        .card img {
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .card-title {
+            color: #624078;
+        }
+
+        .about {
+            background-color: #e9ddf5;
+            padding: 40px 20px;
+        }
+
+        .about p {
+            max-width: 650px;
+            margin: auto;
+        }
+
+        footer {
+            background-color: #76518f;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        footer p {
+            margin: 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Welcome Screen -->
+    <section class="welcome" id="welcome">
+        <div class="container">
+            <h1>Lunéa Fashion</h1>
+            <h5>WOMEN'S LOCAL FASHION</h5>
+
+            <p>
+                Selamat datang di Lunéa Fashion!
+                Temukan berbagai pilihan pakaian wanita
+                dengan model simpel, nyaman, dan harga terjangkau.
+                Tampil lebih menarik dan percaya diri bersama kami.
+            </p>
+
+            <a href="#home" class="btn-start">Get Started</a>
+        </div>
+    </section>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">Lunéa Fashion</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#produk">Product</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home -->
+    <section id="home" class="home">
+        <div class="container text-center">
+            <h1>Welcome to Lunéa Fashion</h1>
+            <p>Temukan pakaian wanita yang simpel, nyaman, dan stylish.</p>
+            <a href="#produk" class="btn btn-purple">Lihat Produk</a>
+        </div>
+    </section>
+
+    <!-- Kategori -->
+    <section class="container mt-5">
+        <h3 class="text-center mb-4">Kategori Produk</h3>
+
+        <div class="row text-center">
+            <div class="col-6 col-md-3 mb-3">
+                <div class="category">Blouse</div>
+            </div>
+
+            <div class="col-6 col-md-3 mb-3">
+                <div class="category">Cardigan</div>
+            </div>
+
+            <div class="col-6 col-md-3 mb-3">
+                <div class="category">Dress</div>
+            </div>
+
+            <div class="col-6 col-md-3 mb-3">
+                <div class="category">Skirt</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Produk -->
+    <section id="produk" class="container mt-5">
+        <h3 class="text-center mb-4">Our Products</h3>
+
+        <div class="row">
+
+            <div class="col-md-4 col-sm-6 mb-4">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1551163943-3f6a855d1153?w=500" class="card-img-top" alt="Blouse">
+                    <div class="card-body">
+                        <h5 class="card-title">Cream Blouse</h5>
+                        <p>Rp89.000</p>
+                        <button class="btn btn-purple" onclick="tambahKeranjang()">Beli Sekarang</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-sm-6 mb-4">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=500" class="card-img-top" alt="Cardigan">
+                    <div class="card-body">
+                        <h5 class="card-title">Brown Cardigan</h5>
+                        <p>Rp115.000</p>
+                        <button class="btn btn-purple" onclick="tambahKeranjang()">Beli Sekarang</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-sm-6 mb-4">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1598554747436-c9293d6a588f?w=500" class="card-img-top" alt="Shirt">
+                    <div class="card-body">
+                        <h5 class="card-title">White Shirt</h5>
+                        <p>Rp95.000</p>
+                        <button class="btn btn-purple" onclick="tambahKeranjang()">Beli Sekarang</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-sm-6 mb-4">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=500" class="card-img-top" alt="Dress">
+                    <div class="card-body">
+                        <h5 class="card-title">Mocha Dress</h5>
+                        <p>Rp145.000</p>
+                        <button class="btn btn-purple" onclick="tambahKeranjang()">Beli Sekarang</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-sm-6 mb-4">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?w=500" class="card-img-top" alt="Skirt">
+                    <div class="card-body">
+                        <h5 class="card-title">Beige Skirt</h5>
+                        <p>Rp105.000</p>
+                        <button class="btn btn-purple" onclick="tambahKeranjang()">Beli Sekarang</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-sm-6 mb-4">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=500" class="card-img-top" alt="Knit Top">
+                    <div class="card-body">
+                        <h5 class="card-title">Knit Top</h5>
+                        <p>Rp99.000</p>
+                        <button class="btn btn-purple" onclick="tambahKeranjang()">Beli Sekarang</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about mt-4">
+        <div class="container text-center">
+            <h3>About Us</h3>
+
+            <p>
+                Lunéa Fashion merupakan toko online yang menyediakan
+                berbagai pilihan pakaian wanita dengan model yang simpel,
+                menarik, dan nyaman digunakan. Kami menghadirkan berbagai
+                jenis pakaian seperti blouse, cardigan, dress, kemeja,
+                dan rok dengan pilihan warna yang cantik seperti cream,
+                beige, putih, dan cokelat.
+            </p>
+
+            <p>
+                Kami ingin membantu wanita menemukan pakaian yang sesuai
+                dengan gaya sehari-hari dengan harga yang terjangkau.
+                Lunéa Fashion selalu berusaha memberikan produk yang
+                berkualitas dan mengikuti perkembangan tren fashion.
+                Terima kasih telah memilih Lunéa Fashion sebagai tempat
+                berbelanja pakaian favorit Anda.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="container text-center mt-5 mb-5">
+        <h3>Contact Us</h3>
+        <p>Email: luneafashion@gmail.com</p>
+        <p>Instagram: @luneafashion</p>
+        <p>No.Telp: 084567329080</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Lunéa Fashion</p>
+    </footer>
+
+    <script>
+        function tambahKeranjang() {
+            alert("Produk berhasil dipilih!");
+        }
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
